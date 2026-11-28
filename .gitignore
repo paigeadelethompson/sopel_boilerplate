@@ -1,0 +1,20 @@
+# Sopel runtime junk
+logs/
+*.log
+*.pid
+
+# Sopel databases
+*.db
+*.sqlite
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
