@@ -82,13 +82,9 @@ without it, add `@plugin.output_prefix('')` to a command — see `_say()` in
 
 ## Configuration
 
-`bot.cfg` is deliberately close to the example project's config: `[core]` keeps
-all the same connection, `exclude`, prefix, flood and logging settings, and
-`[bot]` mirrors the example plugin section so its keys can be renamed or
-replaced with settings for your own plugin. Sopel ignores `[bot]` keys the
-plugin does not define.
-
-Only two `[bot]` keys are used by the example commands:
+`bot.cfg` keeps the example project's `[core]` settings (connection, `exclude`,
+prefix, flood and logging). The `[bot]` section holds only the settings the
+plugin actually uses:
 
 - `greeting` — the text `.hello` uses (default `hi`)
 - `min_privilege_echo` — `none`, `voice`, `halfop` or `op` (default `none`)
